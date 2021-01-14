@@ -1,7 +1,7 @@
 Welcome to Egor CLI wiki!
 
 * [Installation](https://github.com/chermehdi/go-egor/wiki/Installation)
-* Usage
+* [Usage](https://github.com/chermehdi/go-egor/wiki/Usage)
 * Commands
   * parse
   * run
