@@ -5,7 +5,7 @@ Welcome to Egor CLI wiki!
 * Commands
    * [Parse](https://github.com/chermehdi/go-egor/wiki/Parse)
    * [Run](https://github.com/chermehdi/go-egor/wiki/Run)
-   * case
+   * [Case](https://github.com/chermehdi/go-egor/wiki/Case)
    * printcase
    * copy
    * showcases
