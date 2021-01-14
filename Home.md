@@ -6,7 +6,7 @@ Welcome to Egor CLI wiki!
    * [Parse](https://github.com/chermehdi/go-egor/wiki/Parse)
    * [Test](https://github.com/chermehdi/go-egor/wiki/Test)
    * [Case](https://github.com/chermehdi/go-egor/wiki/Case)
-   * printcase
+   * [PrintCase](https://github.com/chermehdi/go-egor/wiki/PrintCase)
    * copy
    * showcases
    * batch
