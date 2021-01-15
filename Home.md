@@ -8,5 +8,5 @@ Welcome to Egor CLI wiki!
    * [Case](https://github.com/chermehdi/go-egor/wiki/Case)
    * [PrintCase](https://github.com/chermehdi/go-egor/wiki/PrintCase)
    * [Copy](https://github.com/chermehdi/go-egor/wiki/Copy)
-   * showcases
+   * [ShowCases](https://github.com/chermehdi/go-egor/wiki/ShowCases)
    * batch
